@@ -62,9 +62,9 @@ describing a process).
                                                dcterms:title "Microstructure domain ontology"@en ;
                                                bibo:doi <https://doi.org/10.5281/zenodo.7966659> ;
                                                bibo:status <http://purl.org/adms/status/UnderDevelopment> ;
-                                               vann:preferredNamespacePrefix "mdo" ;
+                                               vann:preferredNamespacePrefix "micro" ;
                                                vann:preferredNamespaceUri "https://w3id.org/emmo/domain/microstructure" ;
-                                               rdfs:label "MDO" ;
+                                               rdfs:label "MICRO" ;
                                                owl:priorVersion "0.3.1"@en ;
                                                owl:versionInfo "0.4.0"@en ;
                                                foaf:fundedBy <https://www.forskningsradet.no/> ;
