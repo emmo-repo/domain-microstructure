@@ -3871,7 +3871,7 @@ emmo:emmo_fd2aa864_eef7_4c3d_8243_9ea832d9df3e rdfs:isDefinedBy <https://w3id.or
 <https://w3id.org/emmo/domain/characterisation-methodology/chameo/hasDateOfCalibration> rdfs:isDefinedBy <https://w3id.org/emmo/domain/microstructure/dependencies#> .
 
 <https://w3id.org/emmo/domain/microstructure> a owl:Ontology ;
-    rdfs:label "MDO"^^xsd:string ;
+    rdfs:label "MICRO"^^xsd:string ;
     dcterms:abstract """The Microstructure Domain Ontology is intended to be a domain ontology
 for physical metallurgy.  The intension is to cover all relevant
 aspect of metallic microstructures, including:
@@ -3918,11 +3918,11 @@ describing a process).
     dcterms:title "Microstructure domain ontology"@en ;
     bibo:doi <https://doi.org/10.5281/zenodo.7966659> ;
     bibo:status <http://purl.org/adms/status/UnderDevelopment> ;
-    vann:preferredNamespacePrefix "mdo"^^xsd:string ;
+    vann:preferredNamespacePrefix "micro"^^xsd:string ;
     vann:preferredNamespaceUri "https://w3id.org/emmo/domain/microstructure"^^xsd:string ;
     owl:imports <https://w3id.org/emmo/domain/microstructure/dependencies> ;
     owl:priorVersion "0.3.1"@en ;
-    owl:versionIRI <https://w3id.org/emmo/domain/microstructure/0.4.0> ;
+    owl:versionIRI <https://w3id.org/emmo/domain/0.4.0/microstructure> ;
     owl:versionInfo "0.4.0"@en ;
     foaf:fundedBy <https://www.forskningsradet.no> ;
     foaf:logo <https://raw.githubusercontent.com/emmo-repo/domain-microstructure/refs/heads/master/doc/figs/logo_64x64.png> .
@@ -5238,11 +5238,11 @@ microstructure:EMMO_6c227576-79ab-5aba-ac08-66ee7854617d a owl:Class ;
     rdfs:comment "A substance that dissolves a solute, resulting in a solution."@en ;
     rdfs:isDefinedBy microstructure: ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom emmo:EMMO_2031516a_2be7_48e8_9af7_7e1270e308fe ;
-            owl:onProperty [ owl:inverseOf emmo:EMMO_dba27ca1_33c9_4443_a912_1519ce4c39ec ] ],
-        [ a owl:Restriction ;
             owl:onProperty emmo:EMMO_dba27ca1_33c9_4443_a912_1519ce4c39ec ;
             owl:someValuesFrom microstructure:EMMO_2733d914-f08a-5ba0-bbce-77c82a7b4ae9 ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom emmo:EMMO_2031516a_2be7_48e8_9af7_7e1270e308fe ;
+            owl:onProperty [ owl:inverseOf emmo:EMMO_dba27ca1_33c9_4443_a912_1519ce4c39ec ] ],
         emmo:EMMO_65a007dc_2550_46b0_b394_3346c67fbb69,
         emmo:EMMO_668fbd5b_6f1b_405c_9c6b_d6067bd0595a ;
     skos:prefLabel "Solvent"@en ;
@@ -5761,15 +5761,15 @@ microstructure:EMMO_848b495f_2124_406c_bc3a_6c211558a511 a owl:Class ;
 
 [] owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger .
 
+[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
+
+[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
+
+[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
+
 [] owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger .
 
 [] owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger .
 
 [] owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger .
-
-[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
-
-[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
-
-[] owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger .
 

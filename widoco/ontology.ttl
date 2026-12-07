@@ -7,7 +7,7 @@
 @base <https://w3id.org/emmo/domain/microstructure#> .
 
 <https://w3id.org/emmo/domain/microstructure> rdf:type owl:Ontology ;
-                                               owl:versionIRI <https://w3id.org/emmo/domain/microstructure/0.4.0> ;
+                                               owl:versionIRI <https://w3id.org/emmo/domain/0.4.0/microstructure> ;
                                                owl:imports <https://w3id.org/emmo/domain/microstructure/dependencies> ;
                                                <http://purl.org/dc/terms/abstract> """The Microstructure Domain Ontology is intended to be a domain ontology
 for physical metallurgy.  The intension is to cover all relevant
@@ -55,9 +55,9 @@ describing a process).
                                                <http://purl.org/dc/terms/title> "Microstructure domain ontology"@en ;
                                                <http://purl.org/ontology/bibo/doi> <https://doi.org/10.5281/zenodo.7966659> ;
                                                <http://purl.org/ontology/bibo/status> <http://purl.org/adms/status/UnderDevelopment> ;
-                                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "mdo" ;
+                                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "micro" ;
                                                <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/emmo/domain/microstructure" ;
-                                               rdfs:label "MDO" ;
+                                               rdfs:label "MICRO" ;
                                                owl:priorVersion "0.3.1"@en ;
                                                owl:versionInfo "0.4.0"@en ;
                                                <http://xmlns.com/foaf/0.1/fundedBy> <https://www.forskningsradet.no> ;
@@ -2499,22 +2499,22 @@ This is to be consistent with the common jargon in metallurgy where grain size a
 [ owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger
 ] .
 
-[ owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger
- ] .
-
-[ owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger
- ] .
-
 [ owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger
  ] .
 
-[ owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger
+[ owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger
  ] .
 
 [ owl:qualifiedCardinality "3"^^xsd:nonNegativeInteger
  ] .
 
 [ owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger
+ ] .
+
+[ owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger
+ ] .
+
+[ owl:qualifiedCardinality "4"^^xsd:nonNegativeInteger
  ] .
 
 #################################################################

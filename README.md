@@ -8,8 +8,8 @@
 -->
 
 
-Microstructure Domain Ontology (MDO)
-====================================
+Microstructure Domain Ontology (MICRO)
+======================================
 The Microstructure Domain Ontology is intended to be a domain ontology
 for physical metallurgy.  The intension is to cover all relevant
 aspect of metallic microstructures, including:

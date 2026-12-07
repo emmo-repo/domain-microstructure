@@ -16,7 +16,7 @@
      xmlns:schema="https://schema.org/"
      xmlns:microstructure="https://w3id.org/emmo/domain/microstructure#">
     <owl:Ontology rdf:about="https://w3id.org/emmo/domain/microstructure">
-        <owl:versionIRI rdf:resource="https://w3id.org/emmo/domain/microstructure/0.4.0"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/emmo/domain/0.4.0/microstructure"/>
         <owl:imports rdf:resource="https://w3id.org/emmo/domain/microstructure/dependencies"/>
         <terms:abstract xml:lang="en">The Microstructure Domain Ontology is intended to be a domain ontology
 for physical metallurgy.  The intension is to cover all relevant
@@ -64,9 +64,9 @@ describing a process).
         <terms:title xml:lang="en">Microstructure domain ontology</terms:title>
         <bibo:doi rdf:resource="https://doi.org/10.5281/zenodo.7966659"/>
         <bibo:status rdf:resource="http://purl.org/adms/status/UnderDevelopment"/>
-        <vann:preferredNamespacePrefix>mdo</vann:preferredNamespacePrefix>
+        <vann:preferredNamespacePrefix>micro</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/emmo/domain/microstructure</vann:preferredNamespaceUri>
-        <rdfs:label>MDO</rdfs:label>
+        <rdfs:label>MICRO</rdfs:label>
         <owl:priorVersion xml:lang="en">0.3.1</owl:priorVersion>
         <owl:versionInfo xml:lang="en">0.4.0</owl:versionInfo>
         <foaf:fundedBy rdf:resource="https://www.forskningsradet.no"/>
@@ -3719,22 +3719,22 @@ This is to be consistent with the common jargon in metallurgy where grain size a
         <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
     </rdf:Description>
     <rdf:Description>
-        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    </rdf:Description>
-    <rdf:Description>
-        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    </rdf:Description>
-    <rdf:Description>
         <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
     </rdf:Description>
     <rdf:Description>
-        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4</owl:qualifiedCardinality>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
     </rdf:Description>
     <rdf:Description>
         <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:qualifiedCardinality>
     </rdf:Description>
     <rdf:Description>
         <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+    </rdf:Description>
+    <rdf:Description>
+        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    </rdf:Description>
+    <rdf:Description>
+        <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4</owl:qualifiedCardinality>
     </rdf:Description>
     
 
